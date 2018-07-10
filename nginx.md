@@ -1,4 +1,5 @@
 * 虚拟目录
+
 更改nginx.conf
 ```js
 location /wx {
@@ -6,4 +7,5 @@ location /wx {
 }
 ```
 * 系统托盘
+
 https://github.com/nginxtray/nginxtray/releases
