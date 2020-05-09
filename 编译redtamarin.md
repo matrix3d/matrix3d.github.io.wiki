@@ -143,3 +143,36 @@ F:\proj\redtamarin\build\targets\debugger32.xml:95: exec returned: -1073741515
 ```
 
 看来cygwin用的make也是win系统我装的那个，需要想办法用cygwin内部的make
+
+安装好后，还是报错，这回和linux的错误差不多.感觉要放弃了
+
+```
+compile-binaries-task:
+
+before:
+   [delete] Deleting directory F:\proj\redtamarin\bin-debug-32\debugger
+    [mkdir] Created dir: F:\proj\redtamarin\bin-debug-32\debugger
+     [echo] debugger32 flags:
+     [echo] --target=i386-windows
+     [echo] --enable-debug
+     [echo] --enable-debugger
+     [exec] AVMPLUS_DESC is not supported on windows via cygwin make.  Ignoring
+description.
+     [exec] Generating F:\proj\redtamarin\bin-debug-32\debugger/Makefile...
+
+compile:
+     [exec] Makefile:52: /F/proj/redtamarin/src/build/rules.mk: No such file or
+directory
+     [exec] make: *** 娌℃湁瑙勫垯鍙埗浣滅洰鏍団??/F/proj/redtamarin/src/build/r
+ules.mk鈥濄?? 鍋滄銆?
+
+BUILD FAILED
+F:\proj\redtamarin\build.xml:495: The following error occurred while executing t
+his line:
+F:\proj\redtamarin\build.xml:693: The following error occurred while executing t
+his line:
+F:\proj\redtamarin\build\targets\debugger32.xml:95: exec returned: 2
+
+Total time: 0 seconds
+
+```
