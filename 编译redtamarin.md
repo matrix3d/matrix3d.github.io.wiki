@@ -74,3 +74,27 @@ before:
      [exec] AVMPLUS_DESC is not supported on windows via cygwin make.  Ignoring description.
      [exec] Generating F:\proj\redtamarin\bin-debug-32\release/Makefile...
 ```
+
+看来直接用win编译不了，重新还原刚才改过的东西用linux编译，还是报错！
+
+```
+compile:
+     [exec] Building shell.thing.pp
+     [exec] Building avmplus.thing.pp
+     [exec] Building MMgc.thing.pp
+     [exec] ../../src/build/rules.mk:30: zlib.thing.pp: No such file or directory
+     [exec] ../../src/build/rules.mk:30: lzma.thing.pp: No such file or directory
+     [exec] ../../src/build/rules.mk:30: vmbase.thing.pp: No such file or directory
+     [exec] ../../src/build/rules.mk:30: MMgc.thing.pp: No such file or directory
+     [exec] ../../src/build/rules.mk:30: avmplus.thing.pp: No such file or directory
+     [exec] ../../src/build/rules.mk:30: shell.thing.pp: No such file or directory
+     [exec] Writing shell.thing.pp: doesn't exist
+     [exec] Writing avmplus.thing.pp: doesn't exist
+     [exec] Writing MMgc.thing.pp: doesn't exist
+     [exec] Building vmbase.thing.pp
+     [exec] Building lzma.thing.pp
+     [exec] Building zlib.thing.pp
+     [exec] Writing vmbase.thing.pp: doesn't exist
+     [exec] Writing lzma.thing.pp: doesn't exist
+     [exec] Writing zlib.thing.pp: doesn't exist
+```
