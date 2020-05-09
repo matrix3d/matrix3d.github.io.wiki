@@ -29,3 +29,24 @@ F:\proj\redtamarin\build.xml:208: Execute failed: java.io.IOException: Cannot ru
             <property name="PYTHON_EXE" value="${winpython_base}"/> -->
 			<property name="PYTHON_EXE" value="D:/Python33/python.exe"/>
 ```
+
+第二个坑！
+
+```cmd
+compile-binaries-task:
+
+before:
+    [mkdir] Created dir: F:\proj\redtamarin\bin-debug-32\release
+     [echo] release32 flags:
+     [echo] --target=i386-windows
+     [exec] Traceback (most recent call last):
+     [exec]   File "../../src/configure.py", line 131, in <module>
+     [exec]     sourcefile = 'core/avmplus.h')
+     [exec]   File "F:\proj\redtamarin\src\build\configuration.py", line 90, in __init__
+     [exec]     self._host = _configGuess(options)
+     [exec]   File "F:\proj\redtamarin\src\build\configuration.py", line 36, in _configGuess
+     [exec]     cputest = build.process.run_for_output(['uname', '-m'])
+     [exec]   File "F:\proj\redtamarin\src\build\process.py", line 17, in run_for_output
+     [exec]     raise Exception("Command failed: '" + cmd + "'")
+     [exec] Exception: Command failed: 'uname -m'
+```
