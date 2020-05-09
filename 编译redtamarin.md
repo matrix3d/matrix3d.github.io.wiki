@@ -120,3 +120,26 @@ before:
 这个bug是因为用了py3，需要改成py2，执行以下命令
 
 ```export PATH="/cygdrive/C/python27-x64/":$PATH```
+
+然后又重复了这个问题
+```
+before:
+   [delete] Deleting directory F:\proj\redtamarin\bin-debug-32\debugger
+    [mkdir] Created dir: F:\proj\redtamarin\bin-debug-32\debugger
+     [echo] debugger32 flags:
+     [echo] --target=i386-windows
+     [echo] --enable-debug
+     [echo] --enable-debugger
+     [exec] AVMPLUS_DESC is not supported on windows via cygwin make.  Ignoring description.
+     [exec] Generating F:\proj\redtamarin\bin-debug-32\debugger/Makefile...
+
+compile:
+
+BUILD FAILED
+F:\proj\redtamarin\build.xml:495: The following error occurred while executing this line:
+F:\proj\redtamarin\build.xml:693: The following error occurred while executing this line:
+F:\proj\redtamarin\build\targets\debugger32.xml:95: exec returned: -1073741515
+
+```
+
+看来cygwin用的make也是win系统我装的那个，需要想办法用cygwin内部的make
