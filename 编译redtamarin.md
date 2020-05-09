@@ -178,3 +178,49 @@ Total time: 0 seconds
 ```
 
 再次尝试，把java ant make py等的全部通过cygdrive安装
+
+错误依旧！
+
+```
+     [exec] Building shell.thing.pp
+     [exec] Building MMgc.thing.pp
+     [exec] Building avmplus.thing.pp
+     [exec] Writing shell.thing.pp: doesn't exist
+     [exec] Writing MMgc.thing.pp: doesn't exist
+     [exec] Writing avmplus.thing.pp: doesn't exist
+     [exec] Building vmbase.thing.pp
+     [exec] Writing vmbase.thing.pp: doesn't exist
+     [exec] Writing lzma.thing.pp: doesn't exist
+     [exec] Writing zlib.thing.pp: doesn't exist
+     [exec] Building lzma.thing.pp
+     [exec] Building zlib.thing.pp
+     [exec] true "Preprocessing other-licenses/zlib/adler32"
+     [exec] true "Preprocessing other-licenses/zlib/crc32"
+     [exec] true "Preprocessing other-licenses/zlib/compress"
+     [exec] /cygdrive/f/proj/redtamarin/src/build/cygwin-wrapper.sh: 绗? 78 琛?:
+exec: cl.exe: 鏈壘鍒?
+     [exec] make: *** [/cygdrive/f/proj/redtamarin/src/build/rules.mk:32锛歰ther
+-licenses/zlib/adler32.i] 閿欒 127
+     [exec] make: *** 姝ｅ湪鍒犻櫎鏂囦欢鈥渙ther-licenses/zlib/adler32.i鈥?
+     [exec] make: *** 姝ｅ湪绛夊緟鏈畬鎴愮殑浠诲姟....
+     [exec] /cygdrive/f/proj/redtamarin/src/build/cygwin-wrapper.sh: 绗? 78 琛?:
+exec: cl.exe: 鏈壘鍒?
+     [exec] make: *** [/cygdrive/f/proj/redtamarin/src/build/rules.mk:32锛歰ther
+-licenses/zlib/crc32.i] 閿欒 127
+     [exec] make: *** 姝ｅ湪鍒犻櫎鏂囦欢鈥渙ther-licenses/zlib/crc32.i鈥?
+     [exec] /cygdrive/f/proj/redtamarin/src/build/cygwin-wrapper.sh: 绗? 78 琛?:
+exec: cl.exe: 鏈壘鍒?
+     [exec] make: *** [/cygdrive/f/proj/redtamarin/src/build/rules.mk:32锛歰ther
+-licenses/zlib/compress.i] 閿欒 127
+     [exec] make: *** 姝ｅ湪鍒犻櫎鏂囦欢鈥渙ther-licenses/zlib/compress.i鈥?
+
+BUILD FAILED
+F:\proj\redtamarin\build.xml:495: The following error occurred while executing t
+his line:
+F:\proj\redtamarin\build.xml:693: The following error occurred while executing t
+his line:
+F:\proj\redtamarin\build\targets\debugger32.xml:95: exec returned: 2
+
+Total time: 1 second
+
+```
