@@ -176,3 +176,5 @@ F:\proj\redtamarin\build\targets\debugger32.xml:95: exec returned: 2
 Total time: 0 seconds
 
 ```
+
+再次尝试，把java ant make py等的全部通过cygdrive安装
