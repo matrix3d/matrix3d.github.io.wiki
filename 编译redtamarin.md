@@ -116,3 +116,7 @@ before:
      [exec] SyntaxError: invalid syntax
 
 ```
+
+这个bug是因为用了py3，需要改成py2，执行以下命令
+
+```export PATH="/cygdrive/C/python27-x64/":$PATH```
