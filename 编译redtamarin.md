@@ -52,3 +52,13 @@ before:
 ```
 
 研究了半边无解。因为执行 uname -r .是linux命令。win没这个命令。编译个c++程序tmd咋就这么苦呢。能不能搞的稳定点！
+
+又研究了下，需要直接把cpu设置成x86 64即可 def _configGuess(options):
+
+```py
+configuration.py    
+
+ostest = sys.platform
+    cputest = "x86_64"#build.process.run_for_output(['uname', '-m'])
+    return _configSub(ostest, cputest, options)
+```
