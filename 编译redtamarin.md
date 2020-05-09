@@ -2,7 +2,7 @@ svn https://github.com/Corsaair/redtamarin/trunk
 
 修改 common.properties 配置 修改flexsdk路径
 
-根目录执行ane
+根目录执行ant
 
 第一个坑
 
