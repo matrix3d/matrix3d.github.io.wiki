@@ -50,3 +50,5 @@ before:
      [exec]     raise Exception("Command failed: '" + cmd + "'")
      [exec] Exception: Command failed: 'uname -m'
 ```
+
+研究了半边无解。因为执行 uname -r .是linux命令。win没这个命令。编译个c++程序tmd咋就这么苦呢。能不能搞的稳定点！
