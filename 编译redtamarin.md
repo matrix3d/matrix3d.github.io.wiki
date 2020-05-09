@@ -7,7 +7,8 @@ svn https://github.com/Corsaair/redtamarin/trunk
 第一个坑
 
 ```bat
-F:\proj\redtamarin\build.xml:208: Execute failed: java.io.IOException: Cannot run program "which" (in directory "F:\proj\redtamarin"): CreateProcess error=2, 系统找不到指定的文件。```
+F:\proj\redtamarin\build.xml:208: Execute failed: java.io.IOException: Cannot run program "which" (in directory "F:\proj\redtamarin"): CreateProcess error=2, 系统找不到指定的文件。
+```
 
 发现报错原因是根本不存在which程序，所以把报错的build.xml对应的行数改成
 
@@ -26,4 +27,5 @@ F:\proj\redtamarin\build.xml:208: Execute failed: java.io.IOException: Cannot ru
             </exec>
 
             <property name="PYTHON_EXE" value="${winpython_base}"/> -->
-			<property name="PYTHON_EXE" value="D:/Python33/python.exe"/>```
+			<property name="PYTHON_EXE" value="D:/Python33/python.exe"/>
+```
