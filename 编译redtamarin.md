@@ -62,3 +62,15 @@ ostest = sys.platform
     cputest = "x86_64"#build.process.run_for_output(['uname', '-m'])
     return _configSub(ostest, cputest, options)
 ```
+
+安卓win gun make解决。但是又出现新的错误
+
+```cmd
+before:
+   [delete] Deleting directory F:\proj\redtamarin\bin-debug-32\release
+    [mkdir] Created dir: F:\proj\redtamarin\bin-debug-32\release
+     [echo] release32 flags:
+     [echo] --target=i386-windows
+     [exec] AVMPLUS_DESC is not supported on windows via cygwin make.  Ignoring description.
+     [exec] Generating F:\proj\redtamarin\bin-debug-32\release/Makefile...
+```
