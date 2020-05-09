@@ -98,3 +98,21 @@ compile:
      [exec] Writing lzma.thing.pp: doesn't exist
      [exec] Writing zlib.thing.pp: doesn't exist
 ```
+
+然后换成cygwin编译，代码又诡异的跑到了xcode判断里报错
+```
+before:
+   [delete] Deleting directory F:\proj\redtamarin\bin-debug-32\debugger
+    [mkdir] Created dir: F:\proj\redtamarin\bin-debug-32\debugger
+     [echo] debugger32 flags:
+     [echo] --target=i386-windows
+     [echo] --enable-debug
+     [echo] --enable-debugger
+     [exec]   File "../../src/configure.py", line 89
+     [exec]     print'Unknown SDK version -> %s. Expected values are 104u, 105,
+106, 107, 108, 109, 1010 or 1011.' % sdk_version
+     [exec]
+                                 ^
+     [exec] SyntaxError: invalid syntax
+
+```
