@@ -244,3 +244,7 @@ GnuTLS: Error in the pull function.
 无法建立 SSL 连接。
 
 ```
+
+去 apt-cyg官网看了下，他用的是lynx安装的，所以有安装了lynx
+
+还是不行，github被墙了
