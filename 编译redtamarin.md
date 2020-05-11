@@ -224,3 +224,10 @@ F:\proj\redtamarin\build\targets\debugger32.xml:95: exec returned: 2
 Total time: 1 second
 
 ```
+
+好吧，官方说window要用这个教程
+
+https://github.com/Corsaair/redtamarin/wiki/WindowsSetup
+
+再试试。
+
