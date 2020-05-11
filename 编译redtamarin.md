@@ -231,3 +231,5 @@ https://github.com/Corsaair/redtamarin/wiki/WindowsSetup
 
 再试试。
 
+他提供了一个安装cygwin的脚本，我运行了下，报错。所以手动把脚本提供的几个包安装一下
+
