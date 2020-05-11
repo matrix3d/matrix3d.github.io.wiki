@@ -233,3 +233,14 @@ https://github.com/Corsaair/redtamarin/wiki/WindowsSetup
 
 他提供了一个安装cygwin的脚本，我运行了下，报错。所以手动把脚本提供的几个包安装一下
 
+安装玩cygwin需要安装apt-cyg报错
+
+```
+$ bash.exe -c 'wget -P /bin https://raw.githubusercontent.com/transcode-open/apt-cyg/master/apt-cyg'
+--2020-05-11 10:55:28--  https://raw.githubusercontent.com/transcode-open/apt-cyg/master/apt-cyg
+正在解析主机 raw.githubusercontent.com (raw.githubusercontent.com)... 151.101.0.133, 151.101.64.133, 151.101.128.133, ...
+正在连接 raw.githubusercontent.com (raw.githubusercontent.com)|151.101.0.133|:443... 已连接。
+GnuTLS: Error in the pull function.
+无法建立 SSL 连接。
+
+```
