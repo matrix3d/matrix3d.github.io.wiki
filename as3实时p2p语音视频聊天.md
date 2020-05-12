@@ -7,3 +7,5 @@ rtmfp 基于udp，防火墙限制可回退tcp
 官方提供的下载地址失效，可以下载这个https://sourceforge.net/projects/monaserver/postdownload
 
 启动服务器 根据常见问题 http://www.monaserver.ovh/faq.html 设置ini脚本，添加main.lua,启动服务器
+
+简单照着 MonaVideo 例子做了下，可以完美运行，但是这个例子只支持2个人通话
