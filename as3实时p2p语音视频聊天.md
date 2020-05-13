@@ -16,3 +16,5 @@ https://www.adobe.com/devnet/adobe-media-server/articles/real-time-collaboration
 把meeting源代码 删删减减终于可以正常运行了。发现主要代码就是有个timer，如果长时间连接不上，就回退rtmp协议。
 
 下一步可以测试编译linux和luajit
+
+聊天转文字，监控？
