@@ -12,3 +12,7 @@ rtmfp 基于udp，防火墙限制可回退tcp
 
 这个文章很好
 https://www.adobe.com/devnet/adobe-media-server/articles/real-time-collaboration.html
+
+把meeting源代码 删删减减终于可以正常运行了。发现主要代码就是有个timer，如果长时间连接不上，就回退rtmp协议。
+
+下一步可以测试编译linux和luajit
