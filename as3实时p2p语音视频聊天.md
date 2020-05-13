@@ -18,3 +18,5 @@ https://www.adobe.com/devnet/adobe-media-server/articles/real-time-collaboration
 下一步可以测试编译linux和luajit
 
 聊天转文字，监控？
+
+html flash互通聊天
