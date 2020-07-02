@@ -63,7 +63,7 @@ ostest = sys.platform
     return _configSub(ostest, cputest, options)
 ```
 
-安卓win gun make解决。但是又出现新的错误
+安装win gun make解决。但是又出现新的错误
 
 ```cmd
 before:
