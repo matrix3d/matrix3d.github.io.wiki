@@ -248,3 +248,6 @@ GnuTLS: Error in the pull function.
 去 apt-cyg官网看了下，他用的是lynx安装的，所以有安装了lynx
 
 还是不行，github被墙了
+
+2020年7月2日 11:22:32，用了一个电脑翻墙工具，解决了这个报错，继续编译
+
