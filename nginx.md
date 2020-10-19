@@ -20,3 +20,9 @@ autoindex_localtime on;   #显示文件修改时间为服务器本地时间
 * 系统托盘
 
 https://github.com/nginxtray/nginxtray/releases
+
+* 汉字
+
+需要在这个链接替换文件
+
+https://xilixili.net/2020/01/02/win32-nginx-autoindex-support-chinese/
