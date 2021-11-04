@@ -15,3 +15,8 @@ https://www.bilibili.com/video/BV1qB4y1T7TG
 复制basic.yaml，把unity的行为名字改成basic，执行
 mlagents-learn Basic.yaml --run-id=1 --resume
 
+网页查看
+conda activate ml-agents
+
+tensorboard --logdir results --port 12345
+
