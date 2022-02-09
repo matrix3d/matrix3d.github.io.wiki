@@ -10,6 +10,10 @@ tar -zxvf apache-tomcat-9.0.56.tar.gz
 http://43.154.75.215:8080/
 ```
 
+2 安装nginx
+
+https://cloud.tencent.com/developer/article/1654844
+
 2 安装翻墙工具
 https://github.com/v2fly/fhs-install-v2ray
 配置
