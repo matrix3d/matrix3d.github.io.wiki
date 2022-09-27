@@ -14,6 +14,9 @@ server.xml host
 			<Context path="u3d" docBase="F:\New Unity Project (2)\Assets\AssetBundles"></Context>
       </Host>
 ```
+以上方法10版本已经不推荐
+用一下新方法
+https://blog.csdn.net/ITBigGod/article/details/83750825
 
 目录浏览
 
