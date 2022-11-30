@@ -13,3 +13,5 @@ link.xml
 高性能模式
 
 unity 内置包不用的删除
+
+贴图改成astc 8x8
