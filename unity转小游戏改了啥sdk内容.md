@@ -11,3 +11,5 @@ managed stripping level
 link.xml
 
 高性能模式
+
+unity 内置包不用的删除
