@@ -1,0 +1,9 @@
+wechat-default
+game.js 加入
+if(wx.getSystemInfoSync().platform == 'ios') window.devicePixelRatio = 2; 
+
+ios 15.4有bug，需要改编辑器源码
+https://forum.unity.com/threads/ios-15-webgl-2-issue.1176116/page-2
+
+更改playerprefab 支持webgl
+
